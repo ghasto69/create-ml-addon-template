@@ -1,0 +1,22 @@
+{
+  "create:root": {
+    "criteria": {
+      "0": "2025-10-23 20:10:32 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2025-10-23 20:10:26 +0400"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:sunflower_plains": "2025-10-23 20:10:29 +0400",
+      "minecraft:stony_shore": "2025-10-23 20:10:27 +0400"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}
